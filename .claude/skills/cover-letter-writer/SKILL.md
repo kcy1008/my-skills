@@ -30,3 +30,4 @@ description: 채용 공고에 맞춰 자기소개서 문항에 답변을 작성�
 
 ## 참고 파일
 - `profile.md`: 지원자 경험, 성과, 자격증, 역량별 대표 경험 표
+  실제 사용 시 이 폴더에 본인만의 profile.md를 만들어 둔다 (profile.example.md 형식 참고)
